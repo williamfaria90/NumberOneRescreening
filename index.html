@@ -18,7 +18,7 @@
    LAYOUT: sticky white header, navy hero with photo, white/pale bands, navy contact + footer */
 :root{color-scheme:light;--navy:#0b1f45;--navy2:#132d5e;--gold:#f2b705;--gold2:#d99a00;--ink:#14223b;--mute:#4a5873;--pale:#f3f6fb;--line:#dde4ef}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
 body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
 h2{font-size:clamp(28px,3.6vw,42px);font-weight:800;color:var(--navy)}
@@ -41,13 +41,14 @@ a{color:inherit}
 <style>
 .top{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 2px 12px rgba(11,31,69,.06)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px max(5vw,18px)}
-.brand img{display:block;height:58px;width:auto}
+.brand img{display:block;height:84px;width:auto}
 .nav{display:flex;gap:26px;align-items:center;font:700 15px Montserrat,sans-serif}
 .nav a{text-decoration:none;color:var(--navy)}
 .nav a:hover{color:var(--gold2)}
 .top .btn{min-height:44px;padding:10px 18px;font-size:15px}
-@media(max-width:900px){.nav{display:none}}
-@media(max-width:480px){.brand img{height:44px}.top .btn span{display:none}}
+@media(max-width:900px){.nav{display:none}.brand img{height:70px}}
+.top .btn{white-space:nowrap}
+@media(max-width:480px){.brand img{height:56px}.top .btn span{display:none}.top .btn{padding:10px 12px;font-size:13px;gap:6px}.top .wrap{gap:10px;padding:8px 14px}}
 </style>
 <header class="top">
   <div class="wrap">
@@ -291,7 +292,7 @@ form .btn{width:100%;justify-content:center;margin-top:4px}
 <style>
 .foot{background:#06142f;color:#aab6cf;padding:44px max(5vw,18px) 28px;font-size:15px}
 .foot .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:start}
-.foot img{width:120px;height:auto;display:block}
+.foot img{width:150px;height:auto;display:block}
 .foot h3{color:#fff;font-size:16px;margin-bottom:10px}
 .foot ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 .foot a{text-decoration:none}
